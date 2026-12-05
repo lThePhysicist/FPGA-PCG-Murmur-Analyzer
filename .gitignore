@@ -1,0 +1,37 @@
+# Vivado ara ciktilari (scripts/create_project.tcl ile yeniden uretilir)
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+*.ip_user_files/
+*.xpr
+.Xil/
+*.jou
+*.log
+# KiCad
+*.kicad_prl
+*-backups/
+hardware/tools/
+fp-info-cache
+# MATLAB veri seti (PhysioNet 2016, ayrica indirilir)
+matlab/training/
+matlab/data/
+matlab/annotations/
+*.zip
+!hardware/production/*.zip
+# Genel
+__pycache__/
+*.win.bak
+*.asv
+matlab/results/*_backup.mat
+matlab/results/circor_cache.mat
+fpga/sim_data/
+fpga/sim_out/
+matlab/results/*.mat
+matlab/results/*.json
+*.wdb
+*.pb
+matlab/training/
+matlab/annotations/
+matlab/data/
+hardware/check/
